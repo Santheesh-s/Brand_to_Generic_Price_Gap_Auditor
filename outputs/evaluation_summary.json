@@ -1,0 +1,131 @@
+{
+  "dataset_counts": {
+    "cleaned_branded_rows": 256626,
+    "unique_branded_comp_keys": 17322,
+    "cleaned_jan_aushadhi_rows": 1817,
+    "unique_jan_aushadhi_comp_keys": 1761,
+    "ground_truth_brand_savings_rows": 362
+  },
+  "ablation_study": {
+    "total_branded_rows": 256626,
+    "total_unique_comp_form_pairs": 20632,
+    "exact_only": {
+      "matched_rows": 117274,
+      "row_coverage_pct": 45.7,
+      "matched_unique_pairs": 1135,
+      "pair_coverage_pct": 5.5,
+      "avg_confidence": 1.0,
+      "open_market_beats_ja_rows": 92635
+    },
+    "exact_plus_fuzzy": {
+      "fuzzy_threshold": 88,
+      "matched_rows": 127883,
+      "row_coverage_pct": 49.83,
+      "matched_unique_pairs": 1847,
+      "pair_coverage_pct": 8.95,
+      "fuzzy_only_rows": 10609,
+      "fuzzy_only_pairs": 712,
+      "avg_fuzzy_confidence": 0.9242,
+      "median_fuzzy_confidence": 0.9189,
+      "open_market_beats_ja_rows": 100084
+    },
+    "coverage_gain": {
+      "additional_rows": 10609,
+      "row_coverage_pct_points": 4.13,
+      "relative_row_gain_pct": 9.05,
+      "additional_unique_pairs": 712
+    },
+    "sample_fuzzy_matches": [
+      {
+        "comp_key": "domperidone:30mg|pantoprazole:40mg",
+        "ja_comp_key": "domperidone:30mg|esomeprazole:40mg",
+        "dosage_form": "capsule",
+        "match_confidence": 0.8824,
+        "brand_rows": 2431
+      },
+      {
+        "comp_key": "nandrolone decanoate:50mg",
+        "ja_comp_key": "nandrolone decanoate ml:50mg",
+        "dosage_form": "injection",
+        "match_confidence": 0.9434,
+        "brand_rows": 782
+      },
+      {
+        "comp_key": "nandrolone decanoate:25mg",
+        "ja_comp_key": "nandrolone decanoate ml:25mg",
+        "dosage_form": "injection",
+        "match_confidence": 0.9434,
+        "brand_rows": 643
+      },
+      {
+        "comp_key": "amikacin:100mg",
+        "ja_comp_key": "amikacin ml:100mg",
+        "dosage_form": "injection",
+        "match_confidence": 0.9032,
+        "brand_rows": 421
+      },
+      {
+        "comp_key": "chlorpheniramine:2mg|dextromethorphan:10mg|phenylephrine:5mg",
+        "ja_comp_key": "chlorpheniramin e:2mg|dextromethorphan:10mg|phenylephrine:5mg",
+        "dosage_form": "syrup",
+        "match_confidence": 0.9917,
+        "brand_rows": 374
+      },
+      {
+        "comp_key": "amikacin:250mg",
+        "ja_comp_key": "amikacin ml:250mg",
+        "dosage_form": "injection",
+        "match_confidence": 0.9032,
+        "brand_rows": 371
+      },
+      {
+        "comp_key": "cefpodoxime:200mg|ofloxacin:200mg",
+        "ja_comp_key": "cefixime:200mg|ofloxacin:200mg",
+        "dosage_form": "tablet",
+        "match_confidence": 0.9206,
+        "brand_rows": 262
+      },
+      {
+        "comp_key": "carboxymethylcellulose:0.5%",
+        "ja_comp_key": "carboxymethylcellul ose:0.5%",
+        "dosage_form": "drops",
+        "match_confidence": 0.9818,
+        "brand_rows": 246
+      },
+      {
+        "comp_key": "amoxicillin:250mg|dicloxacillin:250mg",
+        "ja_comp_key": "amoxicillin:250mg|cloxacillin:250mg",
+        "dosage_form": "capsule",
+        "match_confidence": 0.9722,
+        "brand_rows": 236
+      },
+      {
+        "comp_key": "flupenthixol:0.5mg|melitracen:10mg",
+        "ja_comp_key": "flupentixol:0.5mg|melitracen:10mg",
+        "dosage_form": "tablet",
+        "match_confidence": 0.9851,
+        "brand_rows": 224
+      }
+    ]
+  },
+  "ground_truth_validation": {
+    "total_gt_rows": 362,
+    "salt_match_to_ja_exact": 255,
+    "salt_match_to_ja_fuzzy": 33,
+    "salt_match_to_ja_total": 288,
+    "salt_match_rate_exact_pct": 70.44,
+    "salt_match_rate_total_pct": 79.56,
+    "salt_unmatched": 74,
+    "precision": 0.9722,
+    "recall": 0.791,
+    "f1_score": 0.8723,
+    "true_positives": 280,
+    "false_positives": 8,
+    "false_negatives": 74,
+    "gt_comp_present_in_branded_db": 323,
+    "gt_comp_present_in_branded_pct": 89.23,
+    "gt_exact_brand_name_in_branded_db": 67,
+    "ja_price_per_unit_mae_rs": 1.548,
+    "ja_price_per_unit_median_pct_error": 29.54
+  }
+}

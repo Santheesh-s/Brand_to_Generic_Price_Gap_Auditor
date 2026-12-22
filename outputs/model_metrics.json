@@ -1,0 +1,91 @@
+{
+  "dataset": {
+    "total_rows_used": 256168,
+    "train_rows": 204934,
+    "test_rows": 51234,
+    "target": "log(price_premium_ratio)",
+    "features": [
+      "manufacturer_freq",
+      "competing_brand_count",
+      "num_ingredients",
+      "is_fdc",
+      "dosage_form",
+      "therapeutic_category",
+      "manufacturer_top"
+    ]
+  },
+  "linear_regression": {
+    "rmse": 0.8549,
+    "r2": 0.3716
+  },
+  "xgboost": {
+    "rmse": 0.5476,
+    "r2": 0.7422
+  },
+  "improvement": {
+    "rmse_reduction": 0.3073,
+    "r2_gain": 0.3706
+  },
+  "top_shap_features": [
+    {
+      "feature": "competing_brand_count",
+      "mean_abs_shap": 0.5911
+    },
+    {
+      "feature": "dosage_form_injection",
+      "mean_abs_shap": 0.1727
+    },
+    {
+      "feature": "num_ingredients",
+      "mean_abs_shap": 0.0355
+    },
+    {
+      "feature": "dosage_form_tablet",
+      "mean_abs_shap": 0.0337
+    },
+    {
+      "feature": "manufacturer_freq",
+      "mean_abs_shap": 0.0314
+    },
+    {
+      "feature": "therapeutic_category_Antibiotics",
+      "mean_abs_shap": 0.0278
+    },
+    {
+      "feature": "dosage_form_syrup",
+      "mean_abs_shap": 0.0277
+    },
+    {
+      "feature": "therapeutic_category_Diabetes Care",
+      "mean_abs_shap": 0.0239
+    },
+    {
+      "feature": "therapeutic_category_Other / General",
+      "mean_abs_shap": 0.0218
+    },
+    {
+      "feature": "dosage_form_suspension",
+      "mean_abs_shap": 0.0169
+    },
+    {
+      "feature": "is_fdc",
+      "mean_abs_shap": 0.0145
+    },
+    {
+      "feature": "therapeutic_category_Gastrointestinal & Acidity",
+      "mean_abs_shap": 0.0142
+    },
+    {
+      "feature": "therapeutic_category_Vitamins & Minerals",
+      "mean_abs_shap": 0.0129
+    },
+    {
+      "feature": "therapeutic_category_Allergy & Respiratory",
+      "mean_abs_shap": 0.0107
+    },
+    {
+      "feature": "dosage_form_capsule",
+      "mean_abs_shap": 0.0106
+    }
+  ]
+}

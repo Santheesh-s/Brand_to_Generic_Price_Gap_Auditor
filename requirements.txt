@@ -1,0 +1,11 @@
+pandas
+numpy
+rapidfuzz
+scikit-learn
+xgboost
+shap
+streamlit
+plotly
+matplotlib
+joblib
+pdfplumber
