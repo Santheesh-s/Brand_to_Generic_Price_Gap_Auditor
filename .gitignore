@@ -23,12 +23,7 @@ ENV/
 .env
 .env.*
 
-# Large raw datasets & generated artifacts
-# (Comment out any line below if you want to commit these files)
-data/*.csv
-data/*.pdf
-outputs/*.csv
-outputs/*.joblib
+
 
 # OS & editor files
 .DS_Store
