@@ -20,6 +20,7 @@ ENV/
 
 # Streamlit & secrets
 .streamlit/secrets.toml
+.streamlit/local_key.json
 .env
 .env.*
 
